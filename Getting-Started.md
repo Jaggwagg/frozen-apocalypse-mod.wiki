@@ -6,10 +6,10 @@ Here are some getting started tips for the Frozen Apocalypse Mod.
 In order to survive the frozen apocalypse, you must gather enough leather to make thermal armor, get as much surface resources as possible (saplings, wood, animals, etc.), and build an underground base below Y-level 50.
 
 ### Freezing Mobs and Players
-After day 1, any mob or player above 100 blocks will freeze to death. This will continue to decrease until Y-level 50. Any player or mob will freeze to death if they are above Y-level 50.
+After Day 1, any mob or player above 100 blocks will freeze to death. This will continue to decrease until Y-level 50. Any player or mob will freeze to death if they are above Y-level 50.
 
 ### Surface Changes
-After day 0, the surface of the world will quickly become inhospitable. Grass will turn into podzol, water will turn into ice, and ice will turn into obsidian.
+After Day 0, the surface of the world will quickly become inhospitable. Grass will turn into podzol, water will turn into ice, and ice will turn into obsidian.
 
 ### Day By Day Apocalypse Effects
 <details>
@@ -23,3 +23,24 @@ After day 0, the surface of the world will quickly become inhospitable. Grass wi
 <li><b>Day 5-999:</b> Each day, effects are doubled in speed. Any mob or player above 50 blocks will freeze to death.</li>
 </ul>
 </details>
+
+# Thriving
+So, you made it past Day 5. But what now? In order to visit the surface again, you must craft thermal armor and wear **<u>ALL</u>** pieces of it. All pieces of armor is its iron equivalent surrounded by leather. Crafting recipes are below.
+
+<summary>Thermal Helmet</summary>
+<img alt="emp_switch_crafting_recipe" src="https://user-images.githubusercontent.com/33637354/197636531-34df9ca8-068f-458e-b019-cd93ad017a52.png" width="40%" height="40%" />
+</details>
+
+<summary>Thermal Chestplate</summary>
+<img alt="emp_switch_crafting_recipe" src="https://user-images.githubusercontent.com/33637354/197636531-34df9ca8-068f-458e-b019-cd93ad017a52.png" width="40%" height="40%" />
+</details>
+
+<summary>Thermal Leggings</summary>
+<img alt="emp_switch_crafting_recipe" src="https://user-images.githubusercontent.com/33637354/197636531-34df9ca8-068f-458e-b019-cd93ad017a52.png" width="40%" height="40%" />
+</details>
+
+<summary>Thermal Boots</summary>
+<img alt="emp_switch_crafting_recipe" src="https://user-images.githubusercontent.com/33637354/197636531-34df9ca8-068f-458e-b019-cd93ad017a52.png" width="40%" height="40%" />
+</details>
+
+# Perishing
