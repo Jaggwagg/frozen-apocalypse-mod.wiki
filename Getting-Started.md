@@ -51,7 +51,7 @@ All pieces of armor is its iron equivalent surrounded by leather. Crafting recip
 </details>
 
 # Perishing
-So, what if you failed to survive. You died by freezing, a creeper explosion, or a baby zombie by falling down in a cave?
+So, what if you failed to survive. What if you die by freezing, a creeper explosion, or a baby zombie by falling down in a cave?
 
 ### Cold Resistance
 If you happen to die due to any circumstance, the mod will give you 2 minutes of cold resistance once you respawn. This protects you from the mod freezing effects, but nothing else. It should give you enough time to head back underground. You can disable this via gamerules.
