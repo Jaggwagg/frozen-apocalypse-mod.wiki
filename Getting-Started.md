@@ -32,7 +32,7 @@ All pieces of armor is its iron equivalent surrounded by leather. Crafting recip
 
 <details>
 <summary>Thermal Helmet</summary>
-<img alt="thermal_helmet_crafting_recipe" src="https://user-images.githubusercontent.com/33637354/213934078-51ca8e99-12c6-4000-9922-6cc79bcb24a8.png" width="40%" height="40%" />
+<img alt="thermal_helmet_crafting_recipe" src="https://user-images.githubusercontent.com/33637354/214628956-0ee5f90e-b59e-45b7-91fc-e715c7b28f0f.png" width="40%" height="40%" />
 </details>
 
 <details>
