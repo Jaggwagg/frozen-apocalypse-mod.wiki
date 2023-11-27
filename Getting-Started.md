@@ -6,7 +6,9 @@ Here are some getting started tips for the Frozen Apocalypse Mod.
 In order to survive the frozen apocalypse, you must gather enough leather to make thermal armor, get as much surface resources as possible (saplings, wood, animals, etc.), and build an underground base below y-level 20.
 
 ### Freezing Mobs and Players
-After Day 1, any mob or player above 150 blocks will freeze to death. This will continue to decrease until y-level 20. Any player or mob will freeze to death if they are above y-level 20.
+After Day 1, any mob or player above 150 blocks will freeze to death. This will continue to decrease until y-level 20. Any player or mob will freeze to death if they are above y-level 20. To prevent this, you must either wear a full suite of thermal armor (can be mixed) or be close to a heat source defined in the config file.
+
+The default heat sources are torches, campfires, lava, magma blocks and others.
 
 ### Surface Changes
 After Day 0, the surface of the world will quickly become inhospitable. Grass will turn into podzol, water will turn into ice, and lava will turn into obsidian.
