@@ -25,6 +25,7 @@ After Day 0, the surface of the world will quickly become inhospitable. Grass wi
 <li><b>Day 5: </b>Sun is 50% smaller. Same as day 4, except lava turns into obsidian and water/ice turns into packed ice. All entities above 45 y-level freeze very quickly.</li>
 <li><b>Day 6: </b>Sun is 60% smaller. Same as day 5, except it never rains or snows and snow is now replaced with full blocks. All entities above 30 y-level freeze very quickly.</li>
 <li><b>Day 7: </b>Sun is 70% smaller. Same as day 6. All entities above 20 y-level freeze very quickly.</li>
+<li><b>Day 8 and beyond: </b>Day 7 effects are twice as fast.</li>
 </ul>
 </details>
 
