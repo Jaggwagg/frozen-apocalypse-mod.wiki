@@ -12,7 +12,7 @@ For server administrators or general tinkerers, there are gamerules which can mo
 * ****frozenApocalypseDeathProtectionDuration**** - Controls the duration of Frost Resistance given to player after death. Default is ****2400****.
 * ****frozenApocalypseLevel**** - Controls frozen apocalypse level. Must have ****frozenApocalypseLevelOverride**** set to ****true****. Default is ****0****.
 * ****frozenApocalypseLevelOverride**** - Controls whether the frozen apocalypse can be manually controlled. Default is ****false****.
-* ****frozenApocalypseUpdateSpeed**** - Controls the speed of world updating due to the apocalypse. Default is ****3****.
+* ****frozenApocalypseWorldUpdateSpeed**** - Controls the speed of world updating due to the apocalypse. Default is ****3****.
 
 These can be controlled like normal vanilla gamerules with the ****/gamerule**** command.
 ```
