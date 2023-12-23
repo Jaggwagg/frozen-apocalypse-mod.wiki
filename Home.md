@@ -12,7 +12,6 @@ For server administrators or general tinkerers, there are gamerules which can mo
 * ****frozenApocalypseDeathProtectionDuration**** - Controls the duration of Frost Resistance given to player after death. Default is ****2400****.
 * ****frozenApocalypseLevel**** - Controls frozen apocalypse level. Must have ****frozenApocalypseLevelOverride**** set to ****true****. Default is ****0****.
 * ****frozenApocalypseLevelOverride**** - Controls whether the frozen apocalypse can be manually controlled. Default is ****false****.
-* ****frozenApocalypseMaxLevel**** - Controls the maximum frozen apocalypse level. Default is ****8****.
 * ****frozenApocalypseUpdateSpeed**** - Controls the speed of world updating due to the apocalypse. Default is ****3****.
 
 These can be controlled like normal vanilla gamerules with the ****/gamerule**** command.
@@ -21,3 +20,314 @@ These can be controlled like normal vanilla gamerules with the ****/gamerule****
 /gamerule frozenApocalypseLevel 8
 Example which manually sets the apocalypse level to 8.
 ```
+
+# Config
+
+The Frozen Apocalypse mod has extensive configuration options. You can change the current apocalypse level effects or even create you're own apocalypse levels!
+
+## Examples
+
+### Adding a new apocalypse level
+
+Copy the below code and add it to the end of `FROZEN_APOCALYPSE_LEVELS` list. Make sure to be aware of commas.
+
+<details><summary markdown="span">Code</summary>
+
+```json
+{
+  "APOCALYPSE_LEVEL": 9,
+  "STARTING_DAY": 9,
+  "FREEZE_ENTITIES": true,
+  "FREEZING_Y_LEVEL": 10,
+  "FREEZE_DAMAGE": 3.0,
+  "FREEZE_DAMAGE_DELAY": 8,
+  "DISABLE_WEATHER": true,
+  "LEAF_DECAY": true,
+  "GRASS_TO_PODZOL": true,
+  "WATER_TO_ICE": true,
+  "PLACE_SNOW": true,
+  "ICE_TO_PACKED_ICE": true,
+  "LAVA_TO_OBSIDIAN": true,
+  "PLACE_SNOW_BLOCK": true
+}
+```
+
+</details>
+
+### Adding a new heat block
+
+Copy the below code and add it to the end of `HEAT_BLOCKS` list. Replace `mod_id` with the mod id and `block_name` with the name of the mod block. Make sure to be aware of commas.
+
+<details><summary markdown="span">Code</summary>
+
+```json
+{
+  "ID": "mod_id:block_name",
+  "MAX_DISTANCE": 15
+}
+```
+
+</details>
+
+### Deletion
+
+And of course, you can delete defaults within the config file.
+
+## Default Config
+
+In case you may mess something up, or the mod cannot read your or create a new config file for some reason, you can copy the default config below and paste it in your config file. **Make sure to replace the version number with your Frozen Apocalypse version!**
+
+<details><summary markdown="span">Default config</summary>
+
+~~~json
+{
+  "VERSION": "1.0.0",
+  "FROZEN_APOCALYPSE_ENABLED": true,
+  "FROZEN_APOCALYPSE_LEVELS": [
+    {
+      "APOCALYPSE_LEVEL": 0,
+      "STARTING_DAY": 0,
+      "FREEZE_ENTITIES": false,
+      "FREEZING_Y_LEVEL": 0,
+      "FREEZE_DAMAGE": 0.0,
+      "FREEZE_DAMAGE_DELAY": 0,
+      "DISABLE_WEATHER": false,
+      "LEAF_DECAY": false,
+      "GRASS_TO_PODZOL": false,
+      "WATER_TO_ICE": false,
+      "PLACE_SNOW": false,
+      "ICE_TO_PACKED_ICE": false,
+      "LAVA_TO_OBSIDIAN": false,
+      "PLACE_SNOW_BLOCK": false
+    },
+    {
+      "APOCALYPSE_LEVEL": 1,
+      "STARTING_DAY": 1,
+      "FREEZE_ENTITIES": true,
+      "FREEZING_Y_LEVEL": 150,
+      "FREEZE_DAMAGE": 1.0,
+      "FREEZE_DAMAGE_DELAY": 32,
+      "DISABLE_WEATHER": false,
+      "LEAF_DECAY": true,
+      "GRASS_TO_PODZOL": true,
+      "WATER_TO_ICE": false,
+      "PLACE_SNOW": false,
+      "ICE_TO_PACKED_ICE": false,
+      "LAVA_TO_OBSIDIAN": false,
+      "PLACE_SNOW_BLOCK": false
+    },
+    {
+      "APOCALYPSE_LEVEL": 2,
+      "STARTING_DAY": 2,
+      "FREEZE_ENTITIES": true,
+      "FREEZING_Y_LEVEL": 112,
+      "FREEZE_DAMAGE": 1.0,
+      "FREEZE_DAMAGE_DELAY": 32,
+      "DISABLE_WEATHER": false,
+      "LEAF_DECAY": true,
+      "GRASS_TO_PODZOL": true,
+      "WATER_TO_ICE": false,
+      "PLACE_SNOW": false,
+      "ICE_TO_PACKED_ICE": false,
+      "LAVA_TO_OBSIDIAN": false,
+      "PLACE_SNOW_BLOCK": false
+    },
+    {
+      "APOCALYPSE_LEVEL": 3,
+      "STARTING_DAY": 3,
+      "FREEZE_ENTITIES": true,
+      "FREEZING_Y_LEVEL": 84,
+      "FREEZE_DAMAGE": 1.0,
+      "FREEZE_DAMAGE_DELAY": 32,
+      "DISABLE_WEATHER": false,
+      "LEAF_DECAY": true,
+      "GRASS_TO_PODZOL": true,
+      "WATER_TO_ICE": true,
+      "PLACE_SNOW": true,
+      "ICE_TO_PACKED_ICE": false,
+      "LAVA_TO_OBSIDIAN": false,
+      "PLACE_SNOW_BLOCK": false
+    },
+    {
+      "APOCALYPSE_LEVEL": 4,
+      "STARTING_DAY": 4,
+      "FREEZE_ENTITIES": true,
+      "FREEZING_Y_LEVEL": 62,
+      "FREEZE_DAMAGE": 1.0,
+      "FREEZE_DAMAGE_DELAY": 32,
+      "DISABLE_WEATHER": false,
+      "LEAF_DECAY": true,
+      "GRASS_TO_PODZOL": true,
+      "WATER_TO_ICE": true,
+      "PLACE_SNOW": true,
+      "ICE_TO_PACKED_ICE": false,
+      "LAVA_TO_OBSIDIAN": false,
+      "PLACE_SNOW_BLOCK": false
+    },
+    {
+      "APOCALYPSE_LEVEL": 5,
+      "STARTING_DAY": 5,
+      "FREEZE_ENTITIES": true,
+      "FREEZING_Y_LEVEL": 45,
+      "FREEZE_DAMAGE": 1.0,
+      "FREEZE_DAMAGE_DELAY": 32,
+      "DISABLE_WEATHER": false,
+      "LEAF_DECAY": true,
+      "GRASS_TO_PODZOL": true,
+      "WATER_TO_ICE": true,
+      "PLACE_SNOW": true,
+      "ICE_TO_PACKED_ICE": true,
+      "LAVA_TO_OBSIDIAN": true,
+      "PLACE_SNOW_BLOCK": false
+    },
+    {
+      "APOCALYPSE_LEVEL": 6,
+      "STARTING_DAY": 6,
+      "FREEZE_ENTITIES": true,
+      "FREEZING_Y_LEVEL": 30,
+      "FREEZE_DAMAGE": 1.5,
+      "FREEZE_DAMAGE_DELAY": 32,
+      "DISABLE_WEATHER": true,
+      "LEAF_DECAY": true,
+      "GRASS_TO_PODZOL": true,
+      "WATER_TO_ICE": true,
+      "PLACE_SNOW": true,
+      "ICE_TO_PACKED_ICE": true,
+      "LAVA_TO_OBSIDIAN": true,
+      "PLACE_SNOW_BLOCK": true
+    },
+    {
+      "APOCALYPSE_LEVEL": 7,
+      "STARTING_DAY": 7,
+      "FREEZE_ENTITIES": true,
+      "FREEZING_Y_LEVEL": 20,
+      "FREEZE_DAMAGE": 1.5,
+      "FREEZE_DAMAGE_DELAY": 16,
+      "DISABLE_WEATHER": true,
+      "LEAF_DECAY": true,
+      "GRASS_TO_PODZOL": true,
+      "WATER_TO_ICE": true,
+      "PLACE_SNOW": true,
+      "ICE_TO_PACKED_ICE": true,
+      "LAVA_TO_OBSIDIAN": true,
+      "PLACE_SNOW_BLOCK": true
+    },
+    {
+      "APOCALYPSE_LEVEL": 8,
+      "STARTING_DAY": 8,
+      "FREEZE_ENTITIES": true,
+      "FREEZING_Y_LEVEL": 20,
+      "FREEZE_DAMAGE": 2.0,
+      "FREEZE_DAMAGE_DELAY": 16,
+      "DISABLE_WEATHER": true,
+      "LEAF_DECAY": true,
+      "GRASS_TO_PODZOL": true,
+      "WATER_TO_ICE": true,
+      "PLACE_SNOW": true,
+      "ICE_TO_PACKED_ICE": true,
+      "LAVA_TO_OBSIDIAN": true,
+      "PLACE_SNOW_BLOCK": true
+    }
+  ],
+  "HEAT_BLOCKS": [
+    {
+      "ID": "minecraft:beacon",
+      "MAX_DISTANCE": 15
+    },
+    {
+      "ID": "minecraft:campfire",
+      "MAX_DISTANCE": 15
+    },
+    {
+      "ID": "minecraft:conduit",
+      "MAX_DISTANCE": 15
+    },
+    {
+      "ID": "minecraft:end_rod",
+      "MAX_DISTANCE": 14
+    },
+    {
+      "ID": "minecraft:fire",
+      "MAX_DISTANCE": 15
+    },
+    {
+      "ID": "minecraft:ochre_froglight",
+      "MAX_DISTANCE": 15
+    },
+    {
+      "ID": "minecraft:pearlescent_froglight",
+      "MAX_DISTANCE": 15
+    },
+    {
+      "ID": "minecraft:verdant_froglight",
+      "MAX_DISTANCE": 15
+    },
+    {
+      "ID": "minecraft:glowstone",
+      "MAX_DISTANCE": 15
+    },
+    {
+      "ID": "minecraft:jack_o_lantern",
+      "MAX_DISTANCE": 15
+    },
+    {
+      "ID": "minecraft:lantern",
+      "MAX_DISTANCE": 15
+    },
+    {
+      "ID": "minecraft:lava",
+      "MAX_DISTANCE": 15
+    },
+    {
+      "ID": "minecraft:lava_cauldron",
+      "MAX_DISTANCE": 15
+    },
+    {
+      "ID": "minecraft:magma_block",
+      "MAX_DISTANCE": 3
+    },
+    {
+      "ID": "minecraft:redstone_torch",
+      "MAX_DISTANCE": 7
+    },
+    {
+      "ID": "minecraft:sea_lantern",
+      "MAX_DISTANCE": 15
+    },
+    {
+      "ID": "minecraft:shroomlight",
+      "MAX_DISTANCE": 15
+    },
+    {
+      "ID": "minecraft:soul_campfire",
+      "MAX_DISTANCE": 10
+    },
+    {
+      "ID": "minecraft:soul_lantern",
+      "MAX_DISTANCE": 10
+    },
+    {
+      "ID": "minecraft:soul_torch",
+      "MAX_DISTANCE": 10
+    },
+    {
+      "ID": "minecraft:torch",
+      "MAX_DISTANCE": 14
+    },
+    {
+      "ID": "minecraft:wall_torch",
+      "MAX_DISTANCE": 14
+    },
+    {
+      "ID": "minecraft:soul_wall_torch",
+      "MAX_DISTANCE": 10
+    },
+    {
+      "ID": "minecraft:redstone_wall_torch",
+      "MAX_DISTANCE": 7
+    }
+  ]
+}
+~~~
+
+</details>
