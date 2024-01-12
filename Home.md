@@ -1,3 +1,5 @@
+![frozen_apocalypse_logo](https://github.com/Jaggwagg/frozen-apocalypse-mod/assets/33637354/0d136f19-88e3-4486-b11e-9f0fe5b043d7)
+
 # Welcome to the official Frozen Apocalypse Mod wiki!
 
 This is a mod which causes your Minecraft world to freeze by moving it away from the sun. Each day, the world moves farther and farther away from the sun, turning your world into a frozen, apocalyptic wasteland. Hence, the frozen apocalypse!
