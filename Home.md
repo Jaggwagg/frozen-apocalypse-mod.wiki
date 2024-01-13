@@ -25,51 +25,57 @@ Example which manually sets the apocalypse level to 8.
 
 # Config
 
-The Frozen Apocalypse mod has extensive configuration options. You can change the current apocalypse level effects or even create you're own apocalypse levels!
+The Frozen Apocalypse mod has extensive configuration options. You can change the current apocalypse level effects or even create you're own apocalypse levels! The default config file is located at `.minecraft/config/frozen_apocalypse.json`.
+
+One is created for you after you start the game with the mod installed at least once. Below is an example of customizing the config.
 
 ## Examples
 
 ### Adding a new apocalypse level
 
-Copy the below code and add it to the end of `FROZEN_APOCALYPSE_LEVELS` list. Make sure to be aware of commas.
+Here is an example of adding a 10th apocalypse level. Copy the below code and add it to the end of `apocalypseLevels` array. Make sure to be aware of commas.
 
 <details><summary markdown="span">Code</summary>
 
 ```json
 {
-  "APOCALYPSE_LEVEL": 9,
-  "STARTING_DAY": 9,
-  "WORLD_UPDATE_SPEED": 9,
-  "SUN_SIZE": 0.2,
-  "ALL_BIOMES_CAN_SNOW": true,
-  "DISABLE_MOBS_BURN_DURING_DAYLIGHT": true,
-  "FREEZE_ENTITIES": true,
-  "FREEZING_Y_LEVEL": 10,
-  "FREEZE_DAMAGE": 2.5,
-  "FREEZE_DAMAGE_DELAY": 16,
-  "DISABLE_WEATHER": true,
-  "LEAF_DECAY": true,
-  "GRASS_TO_PODZOL": true,
-  "WATER_TO_ICE": true,
-  "PLACE_SNOW": true,
-  "ICE_TO_PACKED_ICE": true,
-  "LAVA_TO_OBSIDIAN": true,
-  "PLACE_SNOW_BLOCK": true
+  "apocalypseLevel": 10,
+  "startingDay": 10,
+  "worldUpdateSpeed": 19,
+  "sunSize": 0.05,
+  "canMobsSurviveDaylight": true,
+  "canMobsSpawnDaylight": true,
+  "canAllBiomesSnow": true,
+  "freezeEntities": true,
+  "freezingYLevel": 10,
+  "minimumHeatSourceDistance": 7,
+  "freezeDamageDelay": 8,
+  "freezeDamage": 3.0,
+  "leavesDecay": true,
+  "grassToFrostedGrass": true,
+  "waterToIce": true,
+  "placeSnow": true,
+  "placeIcicles": true,
+  "frostedGrassToDeadGrass": true,
+  "leavesToDeadLeaves": true,
+  "iceToPackedIce": true,
+  "lavaToObsidian": true,
+  "placeSnowBlock": true,
+  "deadGrassToPermafrost": true
 }
 ```
 
 </details>
 
-### Adding a new heat block
+### Adding a new affected dimension
 
-Copy the below code and add it to the end of `HEAT_BLOCKS` list. Replace `mod_id` with the mod id and `block_name` with the name of the mod block. Make sure to be aware of commas.
+Copy the below code and add it inside the `affectedDimensions` array. Replace `mod_id` with the mod id (or `minecraft`) and `dimension_name` with the name of the dimension. Make sure to be aware of commas.
 
 <details><summary markdown="span">Code</summary>
 
 ```json
 {
-  "ID": "mod_id:block_name",
-  "MAX_DISTANCE": 15
+  "id": "mod_id:dimension_name"
 }
 ```
 
@@ -81,294 +87,315 @@ And of course, you can delete defaults within the config file.
 
 ## Default Config
 
-In case you may mess something up, or the mod cannot read your or create a new config file for some reason, you can copy the default config below and paste it in your config file. **Make sure to replace the version number with your Frozen Apocalypse version!**
+In case you may mess something up, or the mod cannot read your or create a new config file for some reason, you can copy the default config below and paste it in your config file.
 
 <details><summary markdown="span">Default config</summary>
 
 ~~~json
 {
-  "VERSION": "1.1.4",
-  "FROZEN_APOCALYPSE_ENABLED": true,
-  "ALL_BIOMES_CAN_SNOW_ENABLED": true,
-  "SUN_SIZE_CHANGES_ENABLED": true,
-  "FROZEN_APOCALYPSE_LEVELS": [
+  "isFrozenApocalypseEnabled": true,
+  "isSunSizeChangesEnabled": true,
+  "isConvertingMobsEnabled": true,
+  "isPlacingCustomBlocksEnabled": true,
+  "affectedDimensions": [
     {
-      "APOCALYPSE_LEVEL": 0,
-      "STARTING_DAY": 0,
-      "WORLD_UPDATE_SPEED": 0,
-      "SUN_SIZE": 1.0,
-      "ALL_BIOMES_CAN_SNOW": false,
-      "DISABLE_MOBS_BURN_DURING_DAYLIGHT": false,
-      "FREEZE_ENTITIES": false,
-      "FREEZING_Y_LEVEL": 0,
-      "FREEZE_DAMAGE": 0.0,
-      "FREEZE_DAMAGE_DELAY": 0,
-      "DISABLE_WEATHER": false,
-      "LEAF_DECAY": false,
-      "GRASS_TO_PODZOL": false,
-      "WATER_TO_ICE": false,
-      "PLACE_SNOW": false,
-      "ICE_TO_PACKED_ICE": false,
-      "LAVA_TO_OBSIDIAN": false,
-      "PLACE_SNOW_BLOCK": false
-    },
-    {
-      "APOCALYPSE_LEVEL": 1,
-      "STARTING_DAY": 1,
-      "WORLD_UPDATE_SPEED": 1,
-      "SUN_SIZE": 0.9,
-      "ALL_BIOMES_CAN_SNOW": false,
-      "DISABLE_MOBS_BURN_DURING_DAYLIGHT": false,
-      "FREEZE_ENTITIES": true,
-      "FREEZING_Y_LEVEL": 150,
-      "FREEZE_DAMAGE": 1.0,
-      "FREEZE_DAMAGE_DELAY": 32,
-      "DISABLE_WEATHER": false,
-      "LEAF_DECAY": true,
-      "GRASS_TO_PODZOL": true,
-      "WATER_TO_ICE": false,
-      "PLACE_SNOW": false,
-      "ICE_TO_PACKED_ICE": false,
-      "LAVA_TO_OBSIDIAN": false,
-      "PLACE_SNOW_BLOCK": false
-    },
-    {
-      "APOCALYPSE_LEVEL": 2,
-      "STARTING_DAY": 2,
-      "WORLD_UPDATE_SPEED": 2,
-      "SUN_SIZE": 0.8,
-      "ALL_BIOMES_CAN_SNOW": false,
-      "DISABLE_MOBS_BURN_DURING_DAYLIGHT": true,
-      "FREEZE_ENTITIES": true,
-      "FREEZING_Y_LEVEL": 112,
-      "FREEZE_DAMAGE": 1.0,
-      "FREEZE_DAMAGE_DELAY": 32,
-      "DISABLE_WEATHER": false,
-      "LEAF_DECAY": true,
-      "GRASS_TO_PODZOL": true,
-      "WATER_TO_ICE": false,
-      "PLACE_SNOW": false,
-      "ICE_TO_PACKED_ICE": false,
-      "LAVA_TO_OBSIDIAN": false,
-      "PLACE_SNOW_BLOCK": false
-    },
-    {
-      "APOCALYPSE_LEVEL": 3,
-      "STARTING_DAY": 3,
-      "WORLD_UPDATE_SPEED": 3,
-      "SUN_SIZE": 0.7,
-      "ALL_BIOMES_CAN_SNOW": true,
-      "DISABLE_MOBS_BURN_DURING_DAYLIGHT": true,
-      "FREEZE_ENTITIES": true,
-      "FREEZING_Y_LEVEL": 84,
-      "FREEZE_DAMAGE": 1.0,
-      "FREEZE_DAMAGE_DELAY": 32,
-      "DISABLE_WEATHER": false,
-      "LEAF_DECAY": true,
-      "GRASS_TO_PODZOL": true,
-      "WATER_TO_ICE": true,
-      "PLACE_SNOW": true,
-      "ICE_TO_PACKED_ICE": false,
-      "LAVA_TO_OBSIDIAN": false,
-      "PLACE_SNOW_BLOCK": false
-    },
-    {
-      "APOCALYPSE_LEVEL": 4,
-      "STARTING_DAY": 4,
-      "WORLD_UPDATE_SPEED": 4,
-      "SUN_SIZE": 0.6,
-      "ALL_BIOMES_CAN_SNOW": true,
-      "DISABLE_MOBS_BURN_DURING_DAYLIGHT": true,
-      "FREEZE_ENTITIES": true,
-      "FREEZING_Y_LEVEL": 62,
-      "FREEZE_DAMAGE": 1.0,
-      "FREEZE_DAMAGE_DELAY": 32,
-      "DISABLE_WEATHER": false,
-      "LEAF_DECAY": true,
-      "GRASS_TO_PODZOL": true,
-      "WATER_TO_ICE": true,
-      "PLACE_SNOW": true,
-      "ICE_TO_PACKED_ICE": false,
-      "LAVA_TO_OBSIDIAN": false,
-      "PLACE_SNOW_BLOCK": false
-    },
-    {
-      "APOCALYPSE_LEVEL": 5,
-      "STARTING_DAY": 5,
-      "WORLD_UPDATE_SPEED": 5,
-      "SUN_SIZE": 0.5,
-      "ALL_BIOMES_CAN_SNOW": true,
-      "DISABLE_MOBS_BURN_DURING_DAYLIGHT": true,
-      "FREEZE_ENTITIES": true,
-      "FREEZING_Y_LEVEL": 45,
-      "FREEZE_DAMAGE": 1.0,
-      "FREEZE_DAMAGE_DELAY": 32,
-      "DISABLE_WEATHER": false,
-      "LEAF_DECAY": true,
-      "GRASS_TO_PODZOL": true,
-      "WATER_TO_ICE": true,
-      "PLACE_SNOW": true,
-      "ICE_TO_PACKED_ICE": true,
-      "LAVA_TO_OBSIDIAN": true,
-      "PLACE_SNOW_BLOCK": false
-    },
-    {
-      "APOCALYPSE_LEVEL": 6,
-      "STARTING_DAY": 6,
-      "WORLD_UPDATE_SPEED": 6,
-      "SUN_SIZE": 0.4,
-      "ALL_BIOMES_CAN_SNOW": true,
-      "DISABLE_MOBS_BURN_DURING_DAYLIGHT": true,
-      "FREEZE_ENTITIES": true,
-      "FREEZING_Y_LEVEL": 30,
-      "FREEZE_DAMAGE": 1.5,
-      "FREEZE_DAMAGE_DELAY": 32,
-      "DISABLE_WEATHER": false,
-      "LEAF_DECAY": true,
-      "GRASS_TO_PODZOL": true,
-      "WATER_TO_ICE": true,
-      "PLACE_SNOW": true,
-      "ICE_TO_PACKED_ICE": true,
-      "LAVA_TO_OBSIDIAN": true,
-      "PLACE_SNOW_BLOCK": true
-    },
-    {
-      "APOCALYPSE_LEVEL": 7,
-      "STARTING_DAY": 7,
-      "WORLD_UPDATE_SPEED": 7,
-      "SUN_SIZE": 0.3,
-      "ALL_BIOMES_CAN_SNOW": true,
-      "DISABLE_MOBS_BURN_DURING_DAYLIGHT": true,
-      "FREEZE_ENTITIES": true,
-      "FREEZING_Y_LEVEL": 20,
-      "FREEZE_DAMAGE": 1.5,
-      "FREEZE_DAMAGE_DELAY": 16,
-      "DISABLE_WEATHER": false,
-      "LEAF_DECAY": true,
-      "GRASS_TO_PODZOL": true,
-      "WATER_TO_ICE": true,
-      "PLACE_SNOW": true,
-      "ICE_TO_PACKED_ICE": true,
-      "LAVA_TO_OBSIDIAN": true,
-      "PLACE_SNOW_BLOCK": true
-    },
-    {
-      "APOCALYPSE_LEVEL": 8,
-      "STARTING_DAY": 8,
-      "WORLD_UPDATE_SPEED": 8,
-      "SUN_SIZE": 0.3,
-      "ALL_BIOMES_CAN_SNOW": true,
-      "DISABLE_MOBS_BURN_DURING_DAYLIGHT": true,
-      "FREEZE_ENTITIES": true,
-      "FREEZING_Y_LEVEL": 20,
-      "FREEZE_DAMAGE": 2.0,
-      "FREEZE_DAMAGE_DELAY": 16,
-      "DISABLE_WEATHER": true,
-      "LEAF_DECAY": true,
-      "GRASS_TO_PODZOL": true,
-      "WATER_TO_ICE": true,
-      "PLACE_SNOW": true,
-      "ICE_TO_PACKED_ICE": true,
-      "LAVA_TO_OBSIDIAN": true,
-      "PLACE_SNOW_BLOCK": true
+      "id": "minecraft:overworld"
     }
   ],
-  "HEAT_BLOCKS": [
+  "freezingImmuneEntities": [
     {
-      "ID": "minecraft:beacon",
-      "MAX_DISTANCE": 15
+      "id": "frozen_apocalypse:cryoboomer"
     },
     {
-      "ID": "minecraft:campfire",
-      "MAX_DISTANCE": 15
+      "id": "frozen_apocalypse:frostbite"
     },
     {
-      "ID": "minecraft:conduit",
-      "MAX_DISTANCE": 15
+      "id": "frozen_apocalypse:iceweaver"
     },
     {
-      "ID": "minecraft:end_rod",
-      "MAX_DISTANCE": 14
+      "id": "frozen_apocalypse:shiverstare"
     },
     {
-      "ID": "minecraft:fire",
-      "MAX_DISTANCE": 15
+      "id": "minecraft:creeper"
     },
     {
-      "ID": "minecraft:ochre_froglight",
-      "MAX_DISTANCE": 15
+      "id": "minecraft:ender_dragon"
     },
     {
-      "ID": "minecraft:pearlescent_froglight",
-      "MAX_DISTANCE": 15
+      "id": "minecraft:polar_bear"
     },
     {
-      "ID": "minecraft:verdant_froglight",
-      "MAX_DISTANCE": 15
+      "id": "minecraft:skeleton"
     },
     {
-      "ID": "minecraft:glowstone",
-      "MAX_DISTANCE": 15
+      "id": "minecraft:spider"
     },
     {
-      "ID": "minecraft:jack_o_lantern",
-      "MAX_DISTANCE": 15
+      "id": "minecraft:stray"
     },
     {
-      "ID": "minecraft:lantern",
-      "MAX_DISTANCE": 15
+      "id": "minecraft:warden"
     },
     {
-      "ID": "minecraft:lava",
-      "MAX_DISTANCE": 15
+      "id": "minecraft:wither"
     },
     {
-      "ID": "minecraft:lava_cauldron",
-      "MAX_DISTANCE": 15
+      "id": "minecraft:wither_skeleton"
     },
     {
-      "ID": "minecraft:magma_block",
-      "MAX_DISTANCE": 3
+      "id": "minecraft:zombie"
+    }
+  ],
+  "apocalypseLevels": [
+    {
+      "apocalypseLevel": 0,
+      "startingDay": 0,
+      "worldUpdateSpeed": 0,
+      "sunSize": 1.0,
+      "canMobsSurviveDaylight": false,
+      "canMobsSpawnDaylight": false,
+      "canAllBiomesSnow": false,
+      "freezeEntities": false,
+      "freezingYLevel": 0,
+      "minimumHeatSourceDistance": 0,
+      "freezeDamageDelay": 0,
+      "freezeDamage": 0.0,
+      "leavesDecay": false,
+      "grassToFrostedGrass": false,
+      "waterToIce": false,
+      "placeSnow": false,
+      "placeIcicles": false,
+      "frostedGrassToDeadGrass": false,
+      "leavesToDeadLeaves": false,
+      "iceToPackedIce": false,
+      "lavaToObsidian": false,
+      "placeSnowBlock": false,
+      "deadGrassToPermafrost": false
     },
     {
-      "ID": "minecraft:redstone_torch",
-      "MAX_DISTANCE": 7
+      "apocalypseLevel": 1,
+      "startingDay": 1,
+      "worldUpdateSpeed": 1,
+      "sunSize": 0.9,
+      "canMobsSurviveDaylight": false,
+      "canMobsSpawnDaylight": false,
+      "canAllBiomesSnow": false,
+      "freezeEntities": true,
+      "freezingYLevel": 150,
+      "minimumHeatSourceDistance": 0,
+      "freezeDamageDelay": 0,
+      "freezeDamage": 0.0,
+      "leavesDecay": false,
+      "grassToFrostedGrass": true,
+      "waterToIce": false,
+      "placeSnow": false,
+      "placeIcicles": false,
+      "frostedGrassToDeadGrass": false,
+      "leavesToDeadLeaves": false,
+      "iceToPackedIce": false,
+      "lavaToObsidian": false,
+      "placeSnowBlock": false,
+      "deadGrassToPermafrost": false
     },
     {
-      "ID": "minecraft:sea_lantern",
-      "MAX_DISTANCE": 15
+      "apocalypseLevel": 2,
+      "startingDay": 2,
+      "worldUpdateSpeed": 3,
+      "sunSize": 0.8,
+      "canMobsSurviveDaylight": false,
+      "canMobsSpawnDaylight": false,
+      "canAllBiomesSnow": false,
+      "freezeEntities": true,
+      "freezingYLevel": 112,
+      "minimumHeatSourceDistance": 1,
+      "freezeDamageDelay": 0,
+      "freezeDamage": 0.0,
+      "leavesDecay": false,
+      "grassToFrostedGrass": true,
+      "waterToIce": false,
+      "placeSnow": false,
+      "placeIcicles": false,
+      "frostedGrassToDeadGrass": false,
+      "leavesToDeadLeaves": false,
+      "iceToPackedIce": false,
+      "lavaToObsidian": false,
+      "placeSnowBlock": false,
+      "deadGrassToPermafrost": false
     },
     {
-      "ID": "minecraft:shroomlight",
-      "MAX_DISTANCE": 15
+      "apocalypseLevel": 3,
+      "startingDay": 3,
+      "worldUpdateSpeed": 5,
+      "sunSize": 0.7,
+      "canMobsSurviveDaylight": true,
+      "canMobsSpawnDaylight": false,
+      "canAllBiomesSnow": true,
+      "freezeEntities": true,
+      "freezingYLevel": 84,
+      "minimumHeatSourceDistance": 2,
+      "freezeDamageDelay": 0,
+      "freezeDamage": 0.0,
+      "leavesDecay": false,
+      "grassToFrostedGrass": true,
+      "waterToIce": true,
+      "placeSnow": true,
+      "placeIcicles": true,
+      "frostedGrassToDeadGrass": false,
+      "leavesToDeadLeaves": true,
+      "iceToPackedIce": false,
+      "lavaToObsidian": false,
+      "placeSnowBlock": false,
+      "deadGrassToPermafrost": false
     },
     {
-      "ID": "minecraft:soul_campfire",
-      "MAX_DISTANCE": 10
+      "apocalypseLevel": 4,
+      "startingDay": 4,
+      "worldUpdateSpeed": 7,
+      "sunSize": 0.6,
+      "canMobsSurviveDaylight": true,
+      "canMobsSpawnDaylight": false,
+      "canAllBiomesSnow": true,
+      "freezeEntities": true,
+      "freezingYLevel": 62,
+      "minimumHeatSourceDistance": 3,
+      "freezeDamageDelay": 0,
+      "freezeDamage": 0.0,
+      "leavesDecay": false,
+      "grassToFrostedGrass": true,
+      "waterToIce": true,
+      "placeSnow": true,
+      "placeIcicles": true,
+      "frostedGrassToDeadGrass": false,
+      "leavesToDeadLeaves": true,
+      "iceToPackedIce": false,
+      "lavaToObsidian": false,
+      "placeSnowBlock": false,
+      "deadGrassToPermafrost": false
     },
     {
-      "ID": "minecraft:soul_lantern",
-      "MAX_DISTANCE": 10
+      "apocalypseLevel": 5,
+      "startingDay": 5,
+      "worldUpdateSpeed": 9,
+      "sunSize": 0.5,
+      "canMobsSurviveDaylight": true,
+      "canMobsSpawnDaylight": false,
+      "canAllBiomesSnow": true,
+      "freezeEntities": true,
+      "freezingYLevel": 45,
+      "minimumHeatSourceDistance": 4,
+      "freezeDamageDelay": 32,
+      "freezeDamage": 0.5,
+      "leavesDecay": false,
+      "grassToFrostedGrass": true,
+      "waterToIce": true,
+      "placeSnow": true,
+      "placeIcicles": true,
+      "frostedGrassToDeadGrass": true,
+      "leavesToDeadLeaves": true,
+      "iceToPackedIce": true,
+      "lavaToObsidian": true,
+      "placeSnowBlock": false,
+      "deadGrassToPermafrost": false
     },
     {
-      "ID": "minecraft:soul_torch",
-      "MAX_DISTANCE": 10
+      "apocalypseLevel": 6,
+      "startingDay": 6,
+      "worldUpdateSpeed": 11,
+      "sunSize": 0.4,
+      "canMobsSurviveDaylight": true,
+      "canMobsSpawnDaylight": true,
+      "canAllBiomesSnow": true,
+      "freezeEntities": true,
+      "freezingYLevel": 30,
+      "minimumHeatSourceDistance": 5,
+      "freezeDamageDelay": 32,
+      "freezeDamage": 1.0,
+      "leavesDecay": false,
+      "grassToFrostedGrass": true,
+      "waterToIce": true,
+      "placeSnow": true,
+      "placeIcicles": true,
+      "frostedGrassToDeadGrass": true,
+      "leavesToDeadLeaves": true,
+      "iceToPackedIce": true,
+      "lavaToObsidian": true,
+      "placeSnowBlock": true,
+      "deadGrassToPermafrost": false
     },
     {
-      "ID": "minecraft:torch",
-      "MAX_DISTANCE": 14
+      "apocalypseLevel": 7,
+      "startingDay": 7,
+      "worldUpdateSpeed": 13,
+      "sunSize": 0.3,
+      "canMobsSurviveDaylight": true,
+      "canMobsSpawnDaylight": true,
+      "canAllBiomesSnow": true,
+      "freezeEntities": true,
+      "freezingYLevel": 20,
+      "minimumHeatSourceDistance": 6,
+      "freezeDamageDelay": 16,
+      "freezeDamage": 1.5,
+      "leavesDecay": false,
+      "grassToFrostedGrass": true,
+      "waterToIce": true,
+      "placeSnow": true,
+      "placeIcicles": true,
+      "frostedGrassToDeadGrass": true,
+      "leavesToDeadLeaves": true,
+      "iceToPackedIce": true,
+      "lavaToObsidian": true,
+      "placeSnowBlock": true,
+      "deadGrassToPermafrost": false
     },
     {
-      "ID": "minecraft:wall_torch",
-      "MAX_DISTANCE": 14
+      "apocalypseLevel": 8,
+      "startingDay": 8,
+      "worldUpdateSpeed": 15,
+      "sunSize": 0.2,
+      "canMobsSurviveDaylight": true,
+      "canMobsSpawnDaylight": true,
+      "canAllBiomesSnow": true,
+      "freezeEntities": true,
+      "freezingYLevel": 20,
+      "minimumHeatSourceDistance": 7,
+      "freezeDamageDelay": 16,
+      "freezeDamage": 2.0,
+      "leavesDecay": true,
+      "grassToFrostedGrass": true,
+      "waterToIce": true,
+      "placeSnow": true,
+      "placeIcicles": true,
+      "frostedGrassToDeadGrass": true,
+      "leavesToDeadLeaves": true,
+      "iceToPackedIce": true,
+      "lavaToObsidian": true,
+      "placeSnowBlock": true,
+      "deadGrassToPermafrost": true
     },
     {
-      "ID": "minecraft:soul_wall_torch",
-      "MAX_DISTANCE": 10
-    },
-    {
-      "ID": "minecraft:redstone_wall_torch",
-      "MAX_DISTANCE": 7
+      "apocalypseLevel": 9,
+      "startingDay": 9,
+      "worldUpdateSpeed": 17,
+      "sunSize": 0.1,
+      "canMobsSurviveDaylight": true,
+      "canMobsSpawnDaylight": true,
+      "canAllBiomesSnow": true,
+      "freezeEntities": true,
+      "freezingYLevel": 20,
+      "minimumHeatSourceDistance": 8,
+      "freezeDamageDelay": 16,
+      "freezeDamage": 2.5,
+      "leavesDecay": true,
+      "grassToFrostedGrass": true,
+      "waterToIce": true,
+      "placeSnow": true,
+      "placeIcicles": true,
+      "frostedGrassToDeadGrass": true,
+      "leavesToDeadLeaves": true,
+      "iceToPackedIce": true,
+      "lavaToObsidian": true,
+      "placeSnowBlock": true,
+      "deadGrassToPermafrost": true
     }
   ]
 }
