@@ -57,6 +57,16 @@ You can view all crafting recipes [here](https://github.com/Jaggwagg/frozen-apoc
 <img alt="iron_thermal_boots_crafting_recipe" src="https://user-images.githubusercontent.com/33637354/213934015-77462b91-1ab1-4839-a2c9-aba35c289fcc.png" width="40%" />
 </details>
 
+### Thermal Horse Armor
+You can also craft thermal variants of horse armor which will protect your horses from the cold. Requires leather and the corresponding piece of horse armor.
+
+<details>
+<summary>Iron Thermal Horse Armor</summary>
+<img alt="iron_thermal_horse_armor_crafting_recipe" src="https://github.com/Jaggwagg/frozen-apocalypse-mod/assets/33637354/fe89e4ed-18f0-4b98-8511-863dae7d3bb2" width="40%" />
+</details>
+
+You can view all crafting recipes [here](https://github.com/Jaggwagg/frozen-apocalypse-mod/wiki/Recipes).
+
 # Perishing
 So, what if you failed to survive. What if you die by freezing, a creeper explosion, or a baby zombie by falling down in a cave?
 
